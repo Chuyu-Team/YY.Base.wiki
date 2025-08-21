@@ -1,0 +1,8 @@
+﻿# EditorConfig is awesome: https://EditorConfig.org
+
+
+[*.md]
+end_of_line = lf
+charset = utf-8-bom
+indent_style = space
+indent_size = 4
